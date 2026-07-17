@@ -17,6 +17,7 @@ const Post = ({image, content, date, user, id})=>{
             borderRadius: "10px",
             margin: "10px 0",
             padding: "10px"
+            
 
         }}>
             

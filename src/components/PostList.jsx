@@ -7,7 +7,11 @@ const PostList = ()=>{
     
     return(
         state.posts.map((post, index)=>(
-            <Post {...post} key={index}/>
+            <div style={{
+            
+            }}>
+                <Post {...post} key={index}/>
+            </div>
         ))
 )
 }
